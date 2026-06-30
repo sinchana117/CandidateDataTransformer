@@ -1,0 +1,15 @@
+{
+  "full_name" : "Sinchana V R",
+  "primary_email" : "sinchana@example.com",
+  "phone" : "+919876543210",
+  "skills" : [ "Java", "Python", "Git", "SQL", "Docker" ],
+  "overall_confidence" : 5.0,
+  "provenance_map" : {
+    "emails" : "recruiter_csv",
+    "resume" : "resume_pdf",
+    "skills" : "github_profile",
+    "full_name" : "github_profile",
+    "phones" : "recruiter_csv",
+    "headline" : "github_profile"
+  }
+}

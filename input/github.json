@@ -1,0 +1,14 @@
+{
+  "name": "Sinchana V R",
+  "email": "sinchana@example.com",
+  "headline": "OSS Contributor & Backend Developer",
+  "skills": [
+    "Java Core",
+    "Git",
+    "Docker"
+  ],
+  "location": {
+    "city": "Bengaluru",
+    "country": "India"
+  }
+}
